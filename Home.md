@@ -45,7 +45,7 @@ Those operating at the application layers are generally called proxies it can ha
 
 # Comunication between server components 💯 :
 
-+++++++ What happens underneath when you tap an URL in your browser is that you actually sent a request to the server and it's something like this :
++++++++ What happens underneath when you tap an URL in your browser is that you sent a request to the server and it's something like this :
 
       GET / HTTP/1.1
 
@@ -53,7 +53,7 @@ Those operating at the application layers are generally called proxies it can ha
 
       Accept-Language: en
 
-+++++++ After The server accepts the connection with you (as a client), it Take the scented Request parse it and keep the wanted elements from it to sent the right Respond and it's something like this: 
++++++++ After The server accepts the connection with you (as a client), it Take the scented Request parse it and keep the wanted elements from it to send the right Respond and it's something like this: 
 
       HTTP/1.1 200 OK
 
